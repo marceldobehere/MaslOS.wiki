@@ -20,6 +20,9 @@ Sets the visibility of the background image.
 ## `mouse offset` (0-4)
 Sets the mouse packet offset. (If the PS2 Mouse is bugging out ya can try setting it to like 1 or 2 and see if it starts working again)
 
+## `mouse image` (image name)
+Sets the current mouse image to the file in the mouse zip file. (Doesn't work since the mouse cursor gets updated constantly but who cares)
+
 ## `password`
 Asks you to enter the password and then sets the password of the current user.
 
