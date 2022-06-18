@@ -6,5 +6,26 @@ There are a few commands already which do a lot of things.
 
 # Terminal commands
 
+commands usually look like this
+`(command) (argument 1) (argument 2) ...`
+
+if a command or an argument has spaces, you can use quotes. (Of course. escape sequences work in quotes too!)
+
+
 ## crash
-crashes the os
+Crashes the Os. (very important, I know)
+
+
+## cls
+Clears the terminal screen.
+
+## malloc
+Mallocs like 20480 bytes of memory. (used for testing)
+
+## exit
+Exits the OS.
+
+## login (username)
+Logs into some account. (Might require you to enter a password)
+
+##
