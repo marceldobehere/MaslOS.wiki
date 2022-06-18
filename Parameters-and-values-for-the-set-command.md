@@ -4,3 +4,36 @@ The set command has a few parameters you can set.
 Sets the color of the username in all terminals.
 [Here is a wiki page for entering color and the formats](https://github.com/marceldobehere/MaslOS/wiki/Colors-in-the-terminal)
 
+
+## `default color` (color)
+Sets the default text color in the terminal.
+
+## `username` (string)
+Sets the username of the user.
+
+## `debug terminal` (on/shown/off/hidden)
+Sets the visibilty of the debug terminal.
+
+## `background image` (on/true/off/false)
+Sets the visibility of the background image.
+
+## `mouse offset` (0-4)
+Sets the mouse packet offset. (If the PS2 Mouse is bugging out ya can try setting it to like 1 or 2 and see if it starts working again)
+
+## `password`
+Asks you to enter the password and then sets the password of the current user.
+
+
+## `mouse color front` (color)
+Sets the front drawing color (left click) of the mouse. (Mouse drawing is currently disabled lmao)
+
+## `mouse color back` (color)
+Sets the back drawing color (right click) of the mouse. (Mouse drawing is currently disabled lmao)
+
+## `window resolution`/`window size` (size)
+Sets the window size. The size has to look like this "(x size) (y size)" (e.g. "500 300")
+
+
+
+
+
