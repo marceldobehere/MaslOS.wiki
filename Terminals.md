@@ -28,4 +28,18 @@ Exits the OS.
 ## login (username)
 Logs into some account. (Might require you to enter a password)
 
-##
+## set (parameter name) (value)
+Sets a parameter to a value.
+
+## get (parameter name)
+Displays a paramater.
+
+## echo (message)
+Echoes a message.
+
+## sleep (time in milliseconds)
+Sleeps for the given time.
+
+## substr (string) (starting index)
+Displays a string starting from that index. (for testing)
+
