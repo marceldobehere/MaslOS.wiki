@@ -48,4 +48,4 @@ Displays a string starting from that index. (for testing)
 Mallocs like 20480 bytes of memory. (used for testing)
 
 ## crash
-Crashes the Os. (very important, I know)
+Crashes the OS. (very important, I know)
