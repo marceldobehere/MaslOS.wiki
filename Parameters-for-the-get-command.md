@@ -15,6 +15,13 @@ Gets the size of the screen.
 ## `stack trace`
 Gets the current stack trace (if enabled).
 
+## `heap stats`
+Gets the stats of the heap.
+Including Amount of heap segments and space used.
+
+## `heap stats detail`
+Gets the same stats as the normal command but also lists every single heap segment.
+
 ## `TSB MS` (Time Since Boot - Milliseconds)
 Gets the time that passed since the boot in milliseconds.
 It uses the PIT Chip.
