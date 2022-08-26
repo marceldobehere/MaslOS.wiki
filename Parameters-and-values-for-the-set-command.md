@@ -36,7 +36,7 @@ Sets the back drawing color (right click) of the mouse. (Mouse drawing is curren
 ## `window resolution`/`window size` (size)
 Sets the window size. The size has to look like this "(x size) (y size)" (e.g. "500 300")
 
-## `test interlace`/ (value from 1 to 8)
+## `test interlace` (value from 1 to 8)
 Sets the test interlace for rendering
 
 
