@@ -30,7 +30,8 @@ It uses the PIT Chip.
 Gets the time that passed since the boot in seconds.
 It uses the PIT Chip too.
 
-
+## `disk count`
+Gets the amount of disks which the OS knows of.
 
 
 
