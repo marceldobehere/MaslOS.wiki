@@ -49,3 +49,27 @@ Mallocs like 20480 bytes of memory. (used for testing)
 
 ## crash
 Crashes the OS. (very important, I know)
+
+## disk
+This is the disk command.
+You can use it to read/write/get data about disks.
+(use `get "disk count"` to get the amount of disks)
+
+there are a few subcommands within disk
+
+### disk (ID) read (amount of bytes)
+This will read an arbitrary amount of bytes starting from sector 0 and will print it as ascii characters.
+
+### disk (ID) write (character) (amount of times) 
+This will write the character an arbitrary amount of times into the disk starting from sector 0.
+
+### disk create (sector count)
+This will create a ram disk with an arbitrary amount of sectors. (1 Sector is 512 bytes)
+
+### disk (ID) get (property)
+This will get some data from the disk.
+Properties:
+* `max sector count` - Maximum amount of sectors the disk has
+
+
+
