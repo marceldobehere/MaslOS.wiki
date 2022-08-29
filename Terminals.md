@@ -76,45 +76,45 @@ Properties:
 This is the partition command/tool. With this command you can manage MRAPS Partitions.
 You can use partitions on any existing disk Interface.
 
-## disk (ID) partition create
+### disk (ID) partition create
 This will create an MRAPS Partition Interface (Instance) for your Disk Interface.
 
-## disk (ID) partition init
+### disk (ID) partition init
 This will initialize a default Partition Table and save it to the disk.
 
-## disk (ID) partition save
+### disk (ID) partition save
 This will save the current Partition Table to the disk.
 
-## disk (ID) partition load
+### disk (ID) partition load
 This will load the Partition Table from the disk.
 
 
-## disk (ID) partition create (PARTITION ID) (SIZE IN BYTES) (NAME)
+### disk (ID) partition create (PARTITION ID) (SIZE IN BYTES) (NAME)
 This will create a Partition with a size and a name from an undefined (not in use) partition.
 
-## disk (ID) partition delete (PARTITION ID)
+### disk (ID) partition delete (PARTITION ID)
 This will set the selected Partition to undefined. (It might get combined with neighbouring undefined Partitions)
 
-## disk (ID) partition wipe (PARTITION ID)
+### disk (ID) partition wipe (PARTITION ID)
 This will wipe the contents of the selected Partition.
 
-## disk (ID) partition resize (PARTITION ID) (SIZE IN BYTES)
+### disk (ID) partition resize (PARTITION ID) (SIZE IN BYTES)
 This will resize the selected Partition.
 The Partition size can (almost) always be decreased, but it can only be increased if the partition after it is undefined.
 
-## disk (ID) partition read (PARTITION ID) (ADDRESS) (AMOUNT IN BYTES)
+### disk (ID) partition read (PARTITION ID) (ADDRESS) (AMOUNT IN BYTES)
 This will read an arbitrary amount of data from a partition and display it as ASCII Text.
 
-## disk (ID) partition write (PARTITION ID) (STRING) (ADDRESS)
+### disk (ID) partition write (PARTITION ID) (STRING) (ADDRESS)
 This will write an ASCII string into an arbitrary address in the selected Partition.
 
-## disk (ID) partition edit (PARTITION ID) (PARAMETER) (VALUE)
+### disk (ID) partition edit (PARTITION ID) (PARAMETER) (VALUE)
 This will edit a parameter of a Partition.
 Parameters:
-* `name`
-* `description`
-* `drive name`
-* `hidden`
+* `name` - Partition Name
+* `description` - Partition Description
+* `drive name` - Drive Name
+* `hidden` - If the Partition is hidden
 
 
 
