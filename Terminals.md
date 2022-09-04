@@ -116,9 +116,59 @@ Parameters:
 * `drive name` - Drive Name
 * `hidden` - If the Partition is hidden
 
+## disk (ID) partition (PARTITION ID) fs
+This is the filesystem command/tool. With this command you can directly manage a filesystem.
+You can use filesystems on any implemented partition (which is big enough)
+MRAFS needs a partition which is bigger than 5MB to store the partition table and have data for files.
 
 
+### disk (ID) partition (PARTITION ID) fs create
+This will create an MRAFS Filesystem Interface (Instance) for your Partition Interface.
 
+### disk (ID) partition (PARTITION ID) fs init
+This will initialise an empty MRAFS Filesystem and save the File table.
+
+### disk (ID) partition (PARTITION ID) fs save
+This will save the File table to the disk (most processes do this automatically).
+
+### disk (ID) partition (PARTITION ID) fs load
+This will load the File table from the disk.
+
+### disk (ID) partition (PARTITION ID) fs list
+This will list all file partitions, files and folders in the entire filesystem.
+
+
+### disk (ID) partition (PARTITION ID) fs create file/folder (FILE/FOLDER PATH)
+This will create an empty file/folder.
+
+### disk (ID) partition (PARTITION ID) fs delete file/folder (FILE/FOLDER PATH)
+This will delete a file/folder.
+(Note: folder deletions will be recursive!)
+
+
+### disk (ID) partition (PARTITION ID) fs read (FILE PATH)
+This will read the entire file and print it.
+
+### disk (ID) partition (PARTITION ID) fs read (FILE PATH) (SIZE IN BYTES)
+This will read an arbitrary amount of bytes from a file.
+
+### disk (ID) partition (PARTITION ID) fs write (FILE PATH) (STRING)
+This will write a string into a file.
+(Note: This will overwrite the file contents!)
+
+
+### disk (ID) partition (PARTITION ID) fs exists file/folder (FILE/FOLDER PATH)
+This will check if a file/folder exists.
+
+### disk (ID) partition (PARTITION ID) fs get files/folders (FOLDER PATH (/ for root directory))
+This will get all files/folders inside of a folder.
+
+
+### disk (ID) partition (PARTITION ID) fs copy file/folder (OLD FILE/FOLDER PATH) (NEW FILE/FOLDER PATH)
+This will copy a file/folder with a new path.
+
+### disk (ID) partition (PARTITION ID) fs rename file/folder (OLD FILE/FOLDER PATH) (NEW FILE/FOLDER PATH)
+This will rename (change the path of it) a file/folder to the new path.
 
 
 
