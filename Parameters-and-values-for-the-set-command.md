@@ -37,7 +37,15 @@ Sets the back drawing color (right click) of the mouse. (Mouse drawing is curren
 Sets the window size. The size has to look like this "(x size) (y size)" (e.g. "500 300")
 
 ## `test interlace` (value from 1 to 8)
-Sets the test interlace for rendering
+Sets the test interlace for rendering.
+
+## `amfv` (number) / `active memory flag value` (number)
+Sets the active memory flag value. This is useful for debugging memory stuff.
+Basically each heap saves the current flag value on creation.
+And if you get all heap data, then the ones whose amfv matches the current global one will get highlighted!
+
+
+
 
 
 
