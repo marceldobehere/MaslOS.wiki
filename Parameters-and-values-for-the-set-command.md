@@ -43,6 +43,7 @@ Sets the test interlace for rendering.
 Sets the active memory flag value. This is useful for debugging memory stuff.
 Basically each heap saves the current flag value on creation.
 And if you get all heap data, then the ones whose amfv matches the current global one will get highlighted!
+(Also it won't get highlighted if the amfv is 0)
 
 
 
