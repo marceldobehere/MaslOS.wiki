@@ -63,8 +63,12 @@ This will read an arbitrary amount of bytes starting from sector 0 and will prin
 ### disk (ID) write (character) (amount of times) 
 This will write the character an arbitrary amount of times into the disk starting from sector 0.
 
-### disk create (sector count)
+### disk create "ram disk" (sector count)
 This will create a ram disk with an arbitrary amount of sectors. (1 Sector is 512 bytes)
+
+### disk create "file disk" (disk number) (partition number) (filepath)
+This will create a file disk linked to the given file. 
+The disk will have the size of the file.
 
 ### disk (ID) get (property)
 This will get some data from the disk.
@@ -140,6 +144,9 @@ This will list all file partitions, files and folders in the entire filesystem.
 
 ### disk (ID) partition (PARTITION ID) fs create file/folder (FILE/FOLDER PATH)
 This will create an empty file/folder.
+
+### disk (ID) partition (PARTITION ID) fs create file (FILE PATH) (FILE SIZE)
+This will create an empty file with a given reserved size.
 
 ### disk (ID) partition (PARTITION ID) fs delete file/folder (FILE/FOLDER PATH)
 This will delete a file/folder.
