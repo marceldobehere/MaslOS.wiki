@@ -45,6 +45,8 @@ Basically each heap saves the current flag value on creation.
 And if you get all heap data, then the ones whose amfv matches the current global one will get highlighted!
 (Also it won't get highlighted if the amfv is 0)
 
+## `mnfcc` / `max non fatal crash count` (value)
+Sets the max non fatal crash count. (The remaining amount of crashes that can happen, before the os commits kernel panic)
 
 
 
