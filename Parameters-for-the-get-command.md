@@ -33,6 +33,9 @@ It uses the PIT Chip too.
 ## `disk count`
 Gets the amount of disks which the OS knows of.
 
+## `drives`
+Lists all drives, which exist on all avaiable disks.
+
 ## `mnfcc` / `max non fatal crash count`
 Gets the max non fatal crash count. (The remaining amount of crashes that can happen, before the os commits kernel panic)
 
