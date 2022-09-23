@@ -50,6 +50,9 @@ Mallocs like 20480 bytes of memory. (used for testing)
 ## crash
 Crashes the OS. (very important, I know)
 
+## beep (on duration in Microseconds) (off duration in Microseconds) (total duration in Milliseconds)
+Attempts to play a beep using the PC-Speaker. (it plays something but it always sounds the same to me)
+
 ## disk
 This is the disk command.
 You can use it to read/write/get data about disks.
