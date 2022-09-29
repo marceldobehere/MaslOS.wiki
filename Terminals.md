@@ -20,6 +20,12 @@ Clears the terminal screen.
 ## echo (message)
 Echoes a message.
 
+## `connect four`
+Opens a game of connect four.
+
+## bf (code)
+Starts a BF Interpreter with said code.
+
 ## sleep (time in milliseconds)
 Sleeps for the given time.
 
