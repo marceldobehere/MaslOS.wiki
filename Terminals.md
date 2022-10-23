@@ -4,6 +4,9 @@ Also the commands are split into Tasks so ya could execute for example to sleep 
 
 There are a few commands already which do a lot of things.
 
+You can also scroll in the terminal by pressing SHIFT + an arrow key.
+
+
 # Terminal commands
 
 commands usually look like this
