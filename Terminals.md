@@ -23,7 +23,7 @@ Clears the terminal screen.
 ## echo (message)
 Echoes a message.
 
-## `connect four`
+## connect four
 Opens a game of connect four.
 
 ## bf (code)
