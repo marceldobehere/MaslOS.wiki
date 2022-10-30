@@ -36,6 +36,9 @@ Sleeps for the given time.
 Exits the OS.
 
 
+## maab (drive name):(path)
+Runs a MAAB file.
+
 ## login (username)
 Logs into some account. (Might require you to enter a password)
 
