@@ -32,6 +32,9 @@ Starts a BF Interpreter with said code.
 ## sleep (time in milliseconds)
 Sleeps for the given time.
 
+## task manager
+runs the task manager. (Can be quit by pressing Q)
+
 ## exit
 Exits the OS.
 
