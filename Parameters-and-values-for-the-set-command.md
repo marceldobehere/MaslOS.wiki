@@ -8,6 +8,9 @@ Sets the color of the username in all terminals.
 ## `default color` (color)
 Sets the default text color in the terminal.
 
+## `fps` (fps)
+Sets the preferred FPS of the OS.
+
 ## `username` (string)
 Sets the username of the user.
 
