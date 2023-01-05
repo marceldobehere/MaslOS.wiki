@@ -22,7 +22,7 @@ Send help 💀
 | 24               | Size Is X Fixed | BOOL     |
 | 25               | Size Is Y Fixed | BOOL     |
 | 30               | ID              | INT64    |
-| 31               | PARENT ID       | INT64    |
+| 31               | Parent ID       | INT64    |
 | 32               | Is Hidden       | BOOL     |
 
 
