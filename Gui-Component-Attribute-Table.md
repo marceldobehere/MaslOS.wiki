@@ -64,7 +64,15 @@ Send help 💀
 | 31               | Use Fixed Size   | BOOL     |
 
 ### TextField Component
-Bleh 7
+| Attribute Number | Attribute Name                  | Datatype |
+|------------------|---------------------------------|----------|
+| 10               | Text Color                      | UINT32   |
+| 11               | Background Color                | UINT32   |
+| 21               | Mouse Hovering Over Button      | BOOL     |
+| 22               | Mouse Clicking On Button        | BOOL     |
+| 30               | Internal Box Component ID       | INT64    |
+| 31               | Internal Rectangle Component ID | INT64    |
+| 32               | Internal Text Component ID      | INT64    |
 
 ### Screen Component
 | Attribute Number | Attribute Name        | Datatype |
