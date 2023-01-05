@@ -46,10 +46,19 @@ Send help 💀
 | 31               | Mouse Hovering Over Button | BOOL     |
 | 32               | Mouse Clicking On Button   | BOOL     |
 
+### Rectangle Component
+| Attribute Number | Attribute Name | Datatype |
+|------------------|----------------|----------|
+| 10               | Fill Color     | UINT32   |
+
+### Text Component
+Bleh 6
+
 ### TextField Component
-Bleh 4
+Bleh 7
 
-
+### Screen Component
+Bleh 5
 
 
 
