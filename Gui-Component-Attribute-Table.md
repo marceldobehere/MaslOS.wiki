@@ -52,7 +52,13 @@ Send help 💀
 | 10               | Fill Color     | UINT32   |
 
 ### Text Component
-Bleh 6
+| Attribute Number | Attribute Name   | Datatype |
+|------------------|------------------|----------|
+| 10               | Text Color       | UINT32   |
+| 11               | Background Color | UINT32   |
+| 20               | Text Address     | UINT64   |
+| 30               | Center Text      | BOOL     |
+| 31               | Use Fixed Size   | BOOL     |
 
 ### TextField Component
 Bleh 7
