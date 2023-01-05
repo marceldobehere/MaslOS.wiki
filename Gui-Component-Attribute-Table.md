@@ -27,7 +27,9 @@ Send help 💀
 
 
 ### Box Component
-Bleh 2
+| Attribute Number | Attribute Name | Datatype |
+|------------------|----------------|----------|
+| 10               | BG Color       | UINT32   |
 
 ### Button Component
 Bleh 3
