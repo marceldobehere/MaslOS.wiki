@@ -21,9 +21,11 @@ Send help 💀
 | 23               | Size Scaled Y   | DOUBLE   |
 | 24               | Size Is X Fixed | BOOL     |
 | 25               | Size Is Y Fixed | BOOL     |
-| 30               | ID              | INT64    |
-| 31               | Parent ID       | INT64    |
-| 32               | Is Hidden       | BOOL     |
+| 30               | Actual Size X   | INT32    |
+| 31               | Actual Size Y   | INT32    |
+| 40               | ID              | INT64    |
+| 41               | Parent ID       | INT64    |
+| 42               | Is Hidden       | BOOL     |
 
 
 ### Box Component
