@@ -11,7 +11,19 @@ Send help 💀
 ## Tables
 
 ### Base Component Attributes
-Bleh 1
+| Attribute Number | Attribute Name  | Datatype |
+|------------------|-----------------|----------|
+| 10               | Position X      | INT32    |
+| 11               | Position Y      | INT32    |
+| 20               | Size Fixed X    | INT32    |
+| 21               | Size Fixed Y    | INT32    |
+| 22               | Size Scaled X   | DOUBLE   |
+| 23               | Size Scaled Y   | DOUBLE   |
+| 24               | Size Is X Fixed | BOOL     |
+| 25               | Size Is Y Fixed | BOOL     |
+| 30               | ID              | INT64    |
+| 31               | PARENT ID       | INT64    |
+| 32               | Is Hidden       | BOOL     |
 
 
 ### Box Component
