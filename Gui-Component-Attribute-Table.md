@@ -34,7 +34,17 @@ Send help 💀
 | 10               | BG Color       | UINT32   |
 
 ### Button Component
-Bleh 3
+| Attribute Number | Attribute Name             | Datatype |
+|------------------|----------------------------|----------|
+| 10               | Text Color Default         | UINT32   |
+| 11               | Text Color Hover           | UINT32   |
+| 12               | Text Color Click           | UINT32   |
+| 20               | Background Color Default   | UINT32   |
+| 21               | Background Color Hover     | UINT32   |
+| 22               | Background Color Click     | UINT32   |
+| 30               | Stick To Default Colors    | BOOL     |
+| 31               | Mouse Hovering Over Button | BOOL     |
+| 32               | Mouse Clicking On Button   | BOOL     |
 
 ### TextField Component
 Bleh 4
