@@ -58,7 +58,11 @@ Bleh 6
 Bleh 7
 
 ### Screen Component
-Bleh 5
+| Attribute Number | Attribute Name        | Datatype |
+|------------------|-----------------------|----------|
+| 10               | Window ID             | INT64    |
+| 11               | Background Color      | UINT32   |
+| 12               | Selected Component ID | INT64    |
 
 
 
