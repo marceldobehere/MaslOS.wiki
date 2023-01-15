@@ -17,6 +17,7 @@ A window also has specific attributes which can be accessed and edited.
 | 51               | Is Border shown       | BOOL     |
 | 52               | Is Window moveable    | BOOL     |
 | 53               | Is Window shown       | BOOL     |
+| 54               | Is Window resizeable  | BOOL     |
 | 60               | Title Text Adress     | UINT64   |
 
 etc
