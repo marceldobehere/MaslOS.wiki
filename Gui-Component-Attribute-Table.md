@@ -83,3 +83,23 @@ Send help 💀
 
 
 
+
+## Component Type Table
+| Type ID | Component Type | Extra Infos                                                                                                                                                         |
+|---------|----------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| 0       | NONE           | Do not use xd                                                                                                                                                       |
+| 1       | Screen         | Will not set the screen to active                                                                                                                                   |
+| 2       | Rect           | Will be a black 50x50 rect                                                                                                                                          |
+| 3       | Box            | Will be a transparent box                                                                                                                                           |
+| 4       | Text           |                                                                                                                                                                     |
+| 5       | Button         | Will be an empty white button,  Inner Rectangle will have the ID 123401, Inner Text will have the ID 123402  (which you should change if you have multiple buttons) |
+| 6       | TextField      | Will be an empty white textfield, Will not be of a fixed size,                                                                                                      |
+|         |                |                                                                                                                                                                     |
+|         |                |                                                                                                                                                                     |
+|         |                |    
+
+
+
+
+
+
