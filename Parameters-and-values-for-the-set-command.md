@@ -29,6 +29,8 @@ Sets the current mouse image to the file in the mouse zip file. (Doesn't work si
 ## `password`
 Asks you to enter the password and then sets the password of the current user.
 
+## `mouse sens` / `mouse sensitivity` (value in % eg 100 or 500 or 50)
+Sets the mouse sensitivity.
 
 ## `mouse color front` (color)
 Sets the front drawing color (left click) of the mouse. (Mouse drawing is currently disabled lmao)
