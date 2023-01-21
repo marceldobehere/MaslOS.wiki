@@ -20,4 +20,3 @@ A window also has specific attributes which can be accessed and edited.
 | 54               | Is Window resizeable  | BOOL     |
 | 60               | Title Text Adress     | UINT64   |
 
-etc
