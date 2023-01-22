@@ -48,6 +48,7 @@ Send help 💀
 | 40               | Internal Box Component ID       | INT64    |
 | 41               | Internal Rectangle Component ID | INT64    |
 | 42               | Internal Text Component ID      | INT64    |
+| 50               | Button State (0 Normal, 1 Hover, 2 Click) | INT32    |
 
 ### Rectangle Component
 | Attribute Number | Attribute Name | Datatype |
