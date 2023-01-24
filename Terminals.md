@@ -4,7 +4,10 @@ Also the commands are split into Tasks so ya could execute for example to sleep 
 
 There are a few commands already which do a lot of things.
 
-You can also scroll in the terminal by pressing SHIFT + an arrow key.
+You can also scroll in the terminal by pressing SHIFT + an arrow key. (on real hardware you sometimes need to toggle numlock or use the right shift)
+
+You can also force quit running tasks by pressing ALT + F1. (This will not close the window)
+
 
 
 # Terminal commands
