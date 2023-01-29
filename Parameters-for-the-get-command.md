@@ -1,5 +1,8 @@
 The get command has a few parameters.
 
+## `bg task run` 
+Shows if the Execution of Tasks which are in a minimized window is enabled. (Enabled by Default and Disabled if a crash happens)
+
 ## `free ram`
 Gets the free ram left.
 
