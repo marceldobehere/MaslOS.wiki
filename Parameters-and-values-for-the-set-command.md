@@ -11,6 +11,9 @@ Sets the default text color in the terminal.
 ## `fps` (fps)
 Sets the preferred FPS of the OS.
 
+## `bg task run` (true/false)
+Enables/Disables the Execution of Tasks which are in a minimized window. (Enabled by Default and Disabled if a crash happens)
+
 ## `username` (string)
 Sets the username of the user.
 
