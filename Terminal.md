@@ -74,6 +74,9 @@ Mallocs like 20480 bytes of memory. (used for testing)
 ## crash
 Crashes the OS. (very important, I know)
 
+## crash 2
+Crashes the OS in a fatal way, activating the Fatal GPF handler.
+
 ## beep (on duration in Microseconds) (off duration in Microseconds) (total duration in Milliseconds)
 Attempts to play a beep using the PC-Speaker. (it plays something but it always sounds the same to me)
 
