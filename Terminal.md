@@ -38,12 +38,18 @@ Sleeps for the given time.
 ## task manager
 runs the task manager. (Can be quit by pressing Q)
 
+## shutdown
+Tries to shut down the OS per ACPI.
+
 ## exit
-Exits the OS.
+Closes the Terminal window. (Same as ALT+F4)
 
 
 ## maab (drive name):(path)
 Runs a MAAB file.
+
+## testo (drive name):(path)
+Tries to run an object file. (Currently still very experimental)
 
 ## login (username)
 Logs into some account. (Might require you to enter a password)
