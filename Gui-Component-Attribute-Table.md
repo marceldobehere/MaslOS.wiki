@@ -89,4 +89,5 @@ This has the data for the GUI Components in the MaslOS GUI Framework for GUI app
 | 4       | Text           |                                                                                                                                                                     |
 | 5       | Button         | Will be an empty white button,  Inner Rectangle will have the ID 123401, Inner Text will have the ID 123402  (which you should change if you have multiple buttons) |
 | 6       | TextField      | Will be an empty white textfield, Will not be of a fixed size                                                                                             
-
+|
+| 7       | Image Rect     |                                                                                                                                                                     |
