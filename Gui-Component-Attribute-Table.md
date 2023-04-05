@@ -76,6 +76,10 @@ This has the data for the GUI Components in the MaslOS GUI Framework for GUI app
 | 11               | Background Color      | UINT32   |
 | 12               | Selected Component ID | INT64    |
 
+### Image Rect Component
+| Attribute Number | Attribute Name        | Datatype |
+|------------------|-----------------------|----------|
+| ??               | IDK                   | INT64    |
 
 
 
