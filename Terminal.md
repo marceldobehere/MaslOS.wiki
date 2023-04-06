@@ -44,6 +44,14 @@ Tries to shut down the OS per ACPI.
 ## exit
 Closes the Terminal window. (Same as ALT+F4)
 
+## tetris
+Starts tetris. (Still WIP and bad)
+
+## img (drive name):(path)
+opens an MBIF image in the Image Viewer
+
+## run (drive name):(path)
+Tries to run/open/whatever a file. (Only works with MBIF (Image) Files rn.
 
 ## maab (drive name):(path)
 Runs a MAAB file.
