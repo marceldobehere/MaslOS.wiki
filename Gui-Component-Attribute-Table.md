@@ -79,7 +79,9 @@ This has the data for the GUI Components in the MaslOS GUI Framework for GUI app
 ### Image Rect Component
 | Attribute Number | Attribute Name        | Datatype |
 |------------------|-----------------------|----------|
-| ??               | IDK                   | INT64    |
+| 10               | IMAGE PATH            | UINT64   |
+| 20               | IMAGE SIZE X          | INT32    |
+| 21               | IMAGE SIZE Y          | INT32    |
 
 
 
