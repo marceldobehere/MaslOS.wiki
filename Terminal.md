@@ -47,8 +47,14 @@ Closes the Terminal window. (Same as ALT+F4)
 ## tetris
 Starts tetris. (Still WIP and bad)
 
+## notepad
+Opens the Notepad.
+
+## img
+Opens the Image Viewer with no Images.
+
 ## img (drive name):(path)
-opens an MBIF image in the Image Viewer
+Opens an MBIF image in the Image Viewer
 
 ## run (drive name):(path)
 Tries to run/open/whatever a file. (Only works with MBIF (Image) Files rn.
