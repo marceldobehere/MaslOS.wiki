@@ -44,6 +44,15 @@ Tries to shut down the OS per ACPI.
 ## exit
 Closes the Terminal window. (Same as ALT+F4)
 
+## music clear
+Clears the music buffer.
+
+## music test
+Plays some test midi notes.
+
+## music mario
+Plays part of a hardcoded mario midi.
+
 ## tetris
 Starts tetris. (Still WIP and bad)
 
