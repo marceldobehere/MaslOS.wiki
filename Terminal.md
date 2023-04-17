@@ -56,8 +56,9 @@ Plays part of a hardcoded mario midi.
 ## tetris
 Starts tetris. (Still WIP and bad)
 
-## dooom
+## doom
 Launches Doom. (WIP and has no audio)
+You can exit the window by holding ESC and CTRL. (Then you can also drag the window around)
 
 ## notepad
 Opens the Notepad.
