@@ -63,6 +63,12 @@ You can exit the window by holding ESC and CTRL. (Then you can also drag the win
 ## notepad
 Opens the Notepad.
 
+## explorer
+Opens the Explorer.
+
+## dbg
+Launches the Debug Ram Viewer.
+
 ## img
 Opens the Image Viewer with no Images.
 
